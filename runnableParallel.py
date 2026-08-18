@@ -28,7 +28,8 @@ parallelChain=RunnableParallel({
 
 result=parallelChain.invoke({'topic':"Ai"})
 
-print(result)
-
+print(result['tweet'])
+print("/n/n/n/n/n/n/n")
+print(result['linkedIn'])
 
 
